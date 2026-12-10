@@ -1,0 +1,35 @@
+export const clinic = {
+  name: "Skin Aesthetics Clinic",
+  tagline: "Doctor-Led Clinical Aesthetics · Sangamner",
+  logo: "/images/clinic-logo.jpg",
+  doctorName: "Dr. Gauri Khandagale",
+  doctorInitials: "GK",
+  qualification: "Cosmetic Chemist · Cosmetologist · Trichologist",
+  experienceSummary: "3 years in aesthetic practice · 7 years in general practice",
+  instagramHandle: "@skinaesthetics1100",
+  location: "Sangamner, Maharashtra",
+  address:
+    "Navin Nagar Road, Above Krishna Icecream, Bagvan Pura, Sangamner, Maharashtra 422605",
+  phoneDisplay: "+91 91127 40207",
+  phone: "+919112740207",
+  telUrl: "tel:+919112740207",
+  whatsapp: "919112740207",
+  whatsappBaseUrl: "https://wa.me/919112740207",
+  email: "rasalgauri66@gmail.com",
+  instagram: "https://www.instagram.com/skinaesthetics1100?gwpx=Z3lvcnBuODFmeWFt",
+  googleMapsUrl: "https://maps.app.goo.gl/DrqbdCXzQL9YR5ci6",
+  googleMapsEmbedUrl:
+    "https://www.google.com/maps/embed?origin=mfe&pb=!1m12!1m8!1m3!1d3759.285149777018!2d74.2107172!3d19.5722759!3m2!1i1024!2i768!4f13.1!2m1!1sSkin+Aesthetics+Clinic,+Sangamner,+Maharashtra!6i17",
+  timingShort: "Fri – Wed: 10:00 AM – 8:00 PM",
+  openingHours: "Friday – Wednesday: 10:00 AM – 8:00 PM",
+  thursdayHours: "Thursday: 10:00 AM – 7:00 PM",
+  thursdaySummary: "Thu: 10:00 AM – 7:00 PM",
+  googleRating: "5.0",
+  googleReviewCount: 84,
+  heroImage: "/images/doctor.jpg",
+  clinicImage: "/images/clinic-placeholder.svg",
+  about:
+    "Skin Aesthetics Clinic provides personalized skin, hair and laser aesthetic care in Sangamner, led by Dr. Gauri Khandagale with attentive guidance tailored to your individual needs.",
+  doctorBio:
+    "Personalized skin, hair and laser aesthetic care with professional guidance and attention to your individual needs. Led by Dr. Gauri Khandagale in Sangamner.",
+};
