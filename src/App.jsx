@@ -118,7 +118,7 @@ export default function App() {
           <>
             <Hero onBookAppointment={openAppointment} />
 
-            <About />
+            <About onBookAppointment={openAppointment} />
 
             <Treatments onBookAppointment={openAppointment} />
 

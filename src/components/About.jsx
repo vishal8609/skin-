@@ -1,79 +1,93 @@
-import { Heart, ShieldCheck, Sparkles } from "lucide-react";
-import { clinic } from "../data/clinic";
+import { ArrowRight, CalendarDays } from "lucide-react";
 
-const features = [
+const highlights = [
   {
-    icon: Heart,
-    title: "Personalised Care",
-    description: "Consultations tailored to your individual skin and hair concerns.",
+    title: "Skin Care",
+    description: "Acne, Peels, Melasma, HydraFacial",
   },
   {
-    icon: ShieldCheck,
-    title: "Patient-Focused Approach",
-    description: "Your comfort, safety and long-term skin health come first.",
+    title: "Hair Trichology",
+    description: "PRP, GFC, Scalp Detox, Hair Fall",
   },
   {
-    icon: Sparkles,
-    title: "Aesthetic Care",
-    description: "Clinical guidance across skin, hair and laser aesthetic treatments.",
+    title: "Laser Aesthetics",
+    description: "Diode Laser, Q-Switch Laser",
   },
 ];
 
-export default function About() {
+export default function About({ onBookAppointment }) {
   return (
-    <section id="about" className="border-t border-[#E5E5E5] bg-[#F8F8F8] px-4 py-16 sm:px-6 sm:py-20 lg:px-10">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
-        {/* Official Clinic Crest Showcase */}
-        <div className="overflow-hidden rounded-[24px] border border-[#E5E5E5] bg-white p-8 shadow-sm sm:p-10">
-          <div className="mx-auto flex max-w-sm flex-col items-center text-center">
-            <img
-              src={clinic.logo}
-              alt={`${clinic.name} crest`}
-              width={400}
-              height={400}
-              loading="lazy"
-              className="aspect-square w-52 rounded-full border border-[#E5E5E5] object-cover shadow-sm sm:w-64"
-            />
-            <p className="mt-6 font-serif text-2xl font-medium text-[#252525]">
-              {clinic.name}
-            </p>
-            <p className="mt-1.5 text-xs font-medium tracking-[0.2em] text-[#888888] uppercase">
-              {clinic.location}
-            </p>
-          </div>
+    <section
+      id="about"
+      className="border-t border-[#E5E5E5] bg-[#F8F8F8] px-4 py-16 sm:px-6 sm:py-24 lg:px-10"
+    >
+      <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
+        {/* Left Side — Facility Photograph */}
+        <div className="relative overflow-hidden rounded-[24px] border border-[#E5E5E5] bg-white shadow-md">
+          <img
+            src="/images/reel-clinic.webp"
+            alt="Skin Aesthetics treatment facility in Sangamner"
+            loading="lazy"
+            className="aspect-square w-full object-cover"
+          />
+
+          <span className="absolute top-4 left-4 rounded-full border border-[#E5E5E5] bg-white/95 px-3.5 py-1.5 text-xs font-medium text-[#252525] shadow-sm backdrop-blur-sm">
+            Sangamner Facility
+          </span>
         </div>
 
-        {/* About Content */}
+        {/* Right Side — About Content */}
         <div>
-          <p className="mb-3 text-xs font-semibold tracking-[0.25em] text-[#888888] uppercase">
-            About Skin Aesthetics
-          </p>
+          <span className="inline-flex items-center rounded-full border border-[#E5E5E5] bg-white px-3.5 py-1 text-[11px] font-semibold tracking-[0.18em] text-[#666666] uppercase">
+            The Skin Aesthetics Experience
+          </span>
 
-          <h2 className="font-serif text-3xl leading-tight font-medium text-[#252525] sm:text-4xl lg:text-[42px]">
-            A personalised approach to skin and aesthetic care.
+          <h2 className="mt-4 font-serif text-3xl leading-tight font-medium text-[#252525] sm:text-4xl lg:text-[44px]">
+            About Skin Aesthetics
           </h2>
 
-          <p className="mt-5 text-base leading-7 text-[#666666]">
-            {clinic.about}
+          <p className="mt-4 text-base leading-7 text-[#666666]">
+            At Skin Aesthetics, we focus on personalized skin, hair and
+            aesthetic care in a welcoming environment. Our approach combines
+            thoughtful consultation with treatment plans tailored to individual
+            needs.
           </p>
 
-          <div className="mt-8 space-y-5">
-            {features.map(({ icon: Icon, title, description }) => (
-              <div key={title} className="flex items-start gap-4">
-                <div className="rounded-xl border border-[#E5E5E5] bg-white p-3.5 text-[#303030]">
-                  <Icon size={21} aria-hidden="true" />
-                </div>
-
-                <div>
-                  <h3 className="font-sans text-base font-semibold text-[#252525]">
-                    {title}
-                  </h3>
-                  <p className="mt-1 text-sm leading-6 text-[#666666]">
-                    {description}
-                  </p>
-                </div>
+          {/* Three Care Pillars */}
+          <div className="mt-7 grid gap-3 sm:grid-cols-3">
+            {highlights.map((item) => (
+              <div
+                key={item.title}
+                className="rounded-2xl border border-[#E5E5E5] bg-white p-4"
+              >
+                <h3 className="font-serif text-base font-medium text-[#252525]">
+                  {item.title}
+                </h3>
+                <p className="mt-1 text-xs leading-5 text-[#666666]">
+                  {item.description}
+                </p>
               </div>
             ))}
+          </div>
+
+          {/* Action Buttons */}
+          <div className="mt-7 flex flex-wrap items-center gap-3.5">
+            <a
+              href="#treatments"
+              className="inline-flex min-h-[46px] items-center gap-2 rounded-xl bg-[#303030] px-5 py-3 text-sm font-medium text-white shadow-sm hover:bg-[#1e1e1e]"
+            >
+              <span>Learn More About Skin Aesthetics</span>
+              <ArrowRight size={16} aria-hidden="true" />
+            </a>
+
+            <button
+              type="button"
+              onClick={() => onBookAppointment?.()}
+              className="inline-flex min-h-[46px] items-center gap-2 rounded-xl border border-[#E5E5E5] bg-white px-5 py-3 text-sm font-medium text-[#252525] hover:bg-[#F2F2F2]"
+            >
+              <CalendarDays size={16} aria-hidden="true" />
+              <span>Book Consultation</span>
+            </button>
           </div>
         </div>
       </div>
