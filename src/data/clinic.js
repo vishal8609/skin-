@@ -10,12 +10,12 @@ export const clinic = {
   location: "Sangamner, Maharashtra",
   address:
     "Navin Nagar Road, Above Krishna Icecream, Bagvan Pura, Sangamner, Maharashtra 422605",
-  phoneDisplay: "+91 91127 40207",
-  phone: "+919112740207",
-  telUrl: "tel:+919112740207",
-  whatsapp: "919112740207",
-  whatsappBaseUrl: "https://wa.me/919112740207",
-  email: "rasalgauri66@gmail.com",
+  phoneDisplay: "+91 95298 75006",
+  phone: "+919529875006",
+  telUrl: "tel:+919529875006",
+  whatsapp: "919529875006",
+  whatsappBaseUrl: "https://wa.me/919529875006",
+  email: "skinaesthetics1100@gmail.com",
   instagram: "https://www.instagram.com/skinaesthetics1100?gwpx=Z3lvcnBuODFmeWFt",
   googleMapsUrl: "https://maps.app.goo.gl/DrqbdCXzQL9YR5ci6",
   googleMapsEmbedUrl:

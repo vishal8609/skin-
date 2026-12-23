@@ -127,7 +127,7 @@ export const faqs = [
     featured: false,
     question: "Do I need to book an appointment before visiting the clinic?",
     answer:
-      "Prior booking is recommended to avoid wait times, as Dr. Gauri provides unhurried one-on-one consultations. You can request a slot via our website form, call +91 91127 40207, or message us on WhatsApp.",
+      "Prior booking is recommended to avoid wait times, as Dr. Gauri provides unhurried one-on-one consultations. You can request a slot via our website form, call +91 95298 75006, or message us on WhatsApp.",
   },
   {
     id: "book-2",
@@ -135,7 +135,7 @@ export const faqs = [
     featured: false,
     question: "Is submitting the WhatsApp booking form an instant confirmation?",
     answer:
-      "Submitting the booking form prepares and opens a WhatsApp request message to +91 91127 40207. Our clinic reception reviews Dr. Gauri's schedule and confirms your exact appointment slot and consultation details.",
+      "Submitting the booking form prepares and opens a WhatsApp request message to +91 95298 75006. Our clinic reception reviews Dr. Gauri's schedule and confirms your exact appointment slot and consultation details.",
   },
   {
     id: "care-1",
