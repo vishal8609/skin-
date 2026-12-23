@@ -46,7 +46,7 @@ export default function About() {
         {/* About Content */}
         <div>
           <p className="mb-3 text-xs font-semibold tracking-[0.25em] text-[#888888] uppercase">
-            About Our Clinic
+            About Skin Aesthetics
           </p>
 
           <h2 className="font-serif text-3xl leading-tight font-medium text-[#252525] sm:text-4xl lg:text-[42px]">

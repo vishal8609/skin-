@@ -19,7 +19,7 @@ export default function Contact({ onBookAppointment }) {
       <div className="mx-auto max-w-7xl">
         <div className="mb-12 text-center sm:mb-14">
           <p className="mb-3 text-xs font-semibold tracking-[0.25em] text-[#888888] uppercase">
-            Visit Our Clinic
+            Visit Skin Aesthetics
           </p>
 
           <h2 className="font-serif text-3xl font-medium text-[#252525] sm:text-4xl md:text-5xl">
@@ -50,7 +50,7 @@ export default function Contact({ onBookAppointment }) {
 
                   <div>
                     <p className="text-sm font-semibold text-[#252525]">
-                      Clinic Location
+                      Location
                     </p>
                     <p className="mt-1 text-sm leading-6 text-[#666666]">
                       {clinic.address}
@@ -65,7 +65,7 @@ export default function Contact({ onBookAppointment }) {
 
                   <div>
                     <p className="text-sm font-semibold text-[#252525]">
-                      Clinic Opening Hours
+                      Opening Hours
                     </p>
                     <p className="mt-1 text-sm text-[#666666]">
                       {clinic.openingHours}
@@ -164,7 +164,7 @@ export default function Contact({ onBookAppointment }) {
             {clinic.googleMapsEmbedUrl ? (
               <iframe
                 src={clinic.googleMapsEmbedUrl}
-                title="Skin Aesthetics Clinic Sangamner Location Map"
+                title="Skin Aesthetics Sangamner Location Map"
                 className="h-[340px] w-full flex-1 border-0 sm:h-[410px]"
                 loading="lazy"
                 allowFullScreen

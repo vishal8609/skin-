@@ -13,9 +13,9 @@ export const faqs = [
     id: "gen-1",
     category: "General",
     featured: true,
-    question: "Where is Skin Aesthetics Clinic located in Sangamner?",
+    question: "Where is Skin Aesthetics located in Sangamner?",
     answer:
-      "Our clinic is conveniently located at Navin Nagar Road, Above Krishna Icecream, Bagvan Pura, Sangamner, Maharashtra 422605, with easy access and landmark visibility.",
+      "Skin Aesthetics is conveniently located at Navin Nagar Road, Above Krishna Icecream, Bagvan Pura, Sangamner, Maharashtra 422605, with easy access and landmark visibility.",
   },
   {
     id: "gen-2",
@@ -29,17 +29,17 @@ export const faqs = [
     id: "gen-3",
     category: "General",
     featured: true,
-    question: "What are the clinic's operating days and timings?",
+    question: "What are the operating days and timings?",
     answer:
-      "Skin Aesthetics Clinic is open 7 days a week: Friday – Wednesday from 10:00 AM to 8:00 PM, and Thursday from 10:00 AM to 7:00 PM.",
+      "Skin Aesthetics is open 7 days a week: Friday – Wednesday from 10:00 AM to 8:00 PM, and Thursday from 10:00 AM to 7:00 PM.",
   },
   {
     id: "gen-4",
     category: "General",
     featured: true,
-    question: "Is Skin Aesthetics Clinic a women-owned business?",
+    question: "Is Skin Aesthetics a women-owned business?",
     answer:
-      "Yes, Skin Aesthetics Clinic is a women-led, doctor-led clinical aesthetics practice offering a private, comfortable, and respectful environment for both female and male patients.",
+      "Yes, Skin Aesthetics is a women-led, doctor-led aesthetic practice offering a private, comfortable, and respectful environment for both female and male patients.",
   },
   {
     id: "skin-1",
@@ -125,7 +125,7 @@ export const faqs = [
     id: "book-1",
     category: "Appointment Booking",
     featured: false,
-    question: "Do I need to book an appointment before visiting the clinic?",
+    question: "Do I need to book an appointment before visiting?",
     answer:
       "Prior booking is recommended to avoid wait times, as Dr. Gauri provides unhurried one-on-one consultations. You can request a slot via our website form, call +91 95298 75006, or message us on WhatsApp.",
   },
@@ -135,7 +135,7 @@ export const faqs = [
     featured: false,
     question: "Is submitting the WhatsApp booking form an instant confirmation?",
     answer:
-      "Submitting the booking form prepares and opens a WhatsApp request message to +91 95298 75006. Our clinic reception reviews Dr. Gauri's schedule and confirms your exact appointment slot and consultation details.",
+      "Submitting the booking form prepares and opens a WhatsApp request message to +91 95298 75006. Our reception reviews Dr. Gauri's schedule and confirms your exact appointment slot and consultation details.",
   },
   {
     id: "care-1",

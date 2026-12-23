@@ -38,8 +38,8 @@ export default function InstagramReels() {
             </h2>
 
             <p className="mt-3 text-base leading-7 text-[#666666]">
-              Discover our clinic, treatments, skincare journeys and latest
-              updates.
+              Discover our treatments, skincare journeys, and latest updates at{" "}
+              {clinic.name}.
             </p>
           </div>
 

@@ -110,7 +110,7 @@ function AppointmentForm({ onClose, selectedTreatment }) {
     ).replace(/\D/g, "");
 
     if (!/^\d{10,15}$/.test(whatsappNumber)) {
-      setError("Clinic WhatsApp number is not configured.");
+      setError("WhatsApp number is not configured.");
       return;
     }
 
@@ -162,20 +162,20 @@ function AppointmentForm({ onClose, selectedTreatment }) {
         <div className="mb-6 pr-5">
 
           <div className="mb-4 inline-flex rounded-full border border-neutral-200 bg-neutral-100 px-3 py-2 text-[10px] font-semibold tracking-widest text-neutral-600">
-            SKIN AESTHETICS CLINIC · SANGAMNER
+            SKIN AESTHETICS · SANGAMNER
           </div>
 
           <h2
             id="appointment-title"
             className="font-serif text-3xl leading-tight text-neutral-900 md:text-4xl"
           >
-            Book In-Clinic Consultation
+            Book Consultation
           </h2>
 
           <p className="mt-3 text-sm leading-6 text-neutral-600">
             Request an appointment with Dr. Gauri Khandagale.
             The consultation fee and appointment slot will be
-            confirmed by the clinic reception.
+            confirmed by our reception.
           </p>
 
         </div>
@@ -381,7 +381,7 @@ function AppointmentForm({ onClose, selectedTreatment }) {
 
             <p className="text-xs leading-5 text-neutral-600">
               Your details will be included in a WhatsApp
-              message to the clinic. Avoid including sensitive
+              message to Skin Aesthetics. Avoid including sensitive
               medical information. This website does not store
               your appointment details in a database.
             </p>
@@ -399,7 +399,7 @@ function AppointmentForm({ onClose, selectedTreatment }) {
 
           <p className="flex items-center justify-center gap-2 text-center text-xs leading-5 text-[#666666]">
             <CalendarDays size={16} />
-            Appointment is subject to clinic confirmation.
+            Appointment is subject to confirmation.
           </p>
 
         </form>

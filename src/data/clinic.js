@@ -1,5 +1,5 @@
 export const clinic = {
-  name: "Skin Aesthetics Clinic",
+  name: "Skin Aesthetics",
   tagline: "Doctor-Led Clinical Aesthetics · Sangamner",
   logo: "/images/clinic-logo.jpg",
   doctorName: "Dr. Gauri Khandagale",
@@ -29,7 +29,7 @@ export const clinic = {
   heroImage: "/images/doctor.jpg",
   clinicImage: "/images/clinic-placeholder.svg",
   about:
-    "Skin Aesthetics Clinic provides personalized skin, hair and laser aesthetic care in Sangamner, led by Dr. Gauri Khandagale with attentive guidance tailored to your individual needs.",
+    "Skin Aesthetics provides personalized skin, hair and laser aesthetic care in Sangamner, led by Dr. Gauri Khandagale with attentive guidance tailored to your individual needs.",
   doctorBio:
     "Personalized skin, hair and laser aesthetic care with professional guidance and attention to your individual needs. Led by Dr. Gauri Khandagale in Sangamner.",
 };

@@ -66,7 +66,7 @@ export default function Footer({
                 href={clinic.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow Skin Aesthetics Clinic on Instagram"
+                aria-label="Follow Skin Aesthetics on Instagram"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white hover:bg-white/15"
               >
                 <InstagramIcon size={18} />
@@ -76,7 +76,7 @@ export default function Footer({
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Chat with Skin Aesthetics Clinic on WhatsApp"
+                aria-label="Chat with Skin Aesthetics on WhatsApp"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white hover:bg-white/15"
               >
                 <WhatsAppIcon size={18} />
@@ -163,7 +163,7 @@ export default function Footer({
           {/* Clinic Hours & Contact */}
           <div>
             <h3 className="mb-5 font-sans text-sm font-semibold tracking-wider text-white uppercase">
-              Clinic Contact &amp; Hours
+              Contact &amp; Hours
             </h3>
 
             <div className="space-y-3.5 text-sm text-[#B5B5B5]">

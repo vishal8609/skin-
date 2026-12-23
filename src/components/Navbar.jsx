@@ -282,7 +282,7 @@ export default function Navbar({
                   className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#E5E5E5] bg-[#F8F8F8] px-3 py-2.5 text-xs font-medium text-[#252525]"
                 >
                   <Phone size={15} aria-hidden="true" />
-                  <span>Call Clinic</span>
+                  <span>Call Now</span>
                 </a>
                 <a
                   href={whatsappLink}

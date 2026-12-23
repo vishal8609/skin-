@@ -36,7 +36,7 @@ export default function FAQPage({ onBackHome, onBookAppointment }) {
           </h1>
 
           <p className="mt-3.5 max-w-2xl text-base leading-7 text-[#666666]">
-            Clear guidance on consultations with {clinic.doctorName}, clinic
+            Clear guidance on consultations with {clinic.doctorName}, operating
             hours, skin and hair protocols, laser safety, and pre- and
             post-treatment care.
           </p>
@@ -84,7 +84,7 @@ export default function FAQPage({ onBackHome, onBookAppointment }) {
                 Still have a specific skin or hair question?
               </h2>
               <p className="mt-1 text-sm text-[#666666]">
-                Reach our clinic reception on WhatsApp or request an in-clinic
+                Reach our reception on WhatsApp or request an in-person
                 consultation.
               </p>
             </div>
@@ -97,7 +97,7 @@ export default function FAQPage({ onBackHome, onBookAppointment }) {
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#E5E5E5] bg-white px-4 py-2.5 text-sm font-medium text-[#252525] hover:bg-[#F2F2F2]"
               >
                 <WhatsAppIcon size={17} className="text-[#25D366]" />
-                <span>WhatsApp Clinic</span>
+                <span>WhatsApp Us</span>
               </a>
 
               <button

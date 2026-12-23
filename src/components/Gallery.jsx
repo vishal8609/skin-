@@ -23,15 +23,15 @@ export default function Gallery() {
 
         <div className="mb-12 text-center">
           <p className="mb-3 text-xs font-semibold tracking-[0.25em] text-[#888888] uppercase">
-            Inside Our Clinic
+            Inside Skin Aesthetics
           </p>
 
           <h2 className="font-serif text-3xl font-medium text-[#252525] sm:text-4xl md:text-5xl">
-            Clinic Gallery
+            Our Gallery
           </h2>
 
           <p className="mt-4 text-base text-[#666666]">
-            Explore our clinic results and treatment environment.
+            Explore our results and treatment environment.
           </p>
         </div>
 
@@ -46,7 +46,7 @@ export default function Gallery() {
             >
               <img
                 src={image}
-                alt={`Clinic gallery ${index + 1}`}
+                alt={`Gallery photograph ${index + 1}`}
                 loading="lazy"
                 className="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
@@ -69,7 +69,7 @@ export default function Gallery() {
           }}
           role="dialog"
           aria-modal="true"
-          aria-label="Clinic photograph"
+          aria-label="Gallery photograph"
         >
           <button
             type="button"
@@ -83,7 +83,7 @@ export default function Gallery() {
 
           <img
             src={selectedImage}
-            alt="Enlarged clinic photograph"
+            alt="Enlarged gallery photograph"
             onClick={(e) => e.stopPropagation()}
             className="max-h-[85vh] max-w-full rounded-xl object-contain"
           />

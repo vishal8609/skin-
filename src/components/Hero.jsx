@@ -89,7 +89,7 @@ export default function Hero({ onBookAppointment }) {
 
             <div className="inline-flex items-center gap-2">
               <ShieldCheck size={15} className="shrink-0 text-[#888888]" aria-hidden="true" />
-              <span>Women-Led Aesthetic Clinic</span>
+              <span>Women-Led Aesthetic Care</span>
             </div>
 
             <a
